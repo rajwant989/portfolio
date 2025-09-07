@@ -1,0 +1,162 @@
+
+
+.firstSection{
+    margin:23px 0;
+}
+
+.leftSection{
+   
+    width: 34px;
+}
+
+.purple{
+   color:rgb(170,107,228);
+}
+
+body{
+    background-color:rgb(0,0,33);
+    color: white;
+}
+
+nav ul li a:hover{
+    color: rgb(153, 153, 226);
+}
+
+#typed-text{
+    color: rgb(170,107,228);
+}
+
+.content {
+  margin-left: 260px;
+  padding: 40px;
+  width: 100%;
+}
+
+.section {
+  padding: 60px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.section h2 {
+  color: #9b59b6;
+}
+
+
+
+.projects {
+  display: flex;
+  gap: 20px;
+}
+
+.project-card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+ body {
+      background: #0f1724; /* dark blue/charcoal */
+      color: #e6eef8;
+      font-family: "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial;
+    }
+
+    .section-card {
+      background: #0f1b2a;
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    .service-icon {
+      width: 72px;
+      height: 72px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(13,202,240,0.12), rgba(155,89,182,0.08));
+      font-size: 28px;
+      color: #0dcaf0;
+      margin-bottom: 12px;
+    }
+
+    .highlight {
+      color: #0dcaf0;
+      font-weight: 600;
+    }
+
+    .price-badge {
+      background: rgba(13,202,240,0.08);
+      color: #0dcaf0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-service:hover {
+      transform: translateY(-8px);
+      transition: transform 250ms ease;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+    }
+
+    .faq-question {
+      color: #cfeffd;
+    }
+
+    a.btn-cta {
+      background: linear-gradient(90deg,#0dcaf0,#9b59b6);
+      color:#081221;
+      border: none;
+    }
+
+    /* small screens padding fix */
+    @media (max-width: 575px) {
+      .section-card { padding: 20px; }
+      .service-icon { width: 64px; height: 64px; font-size: 24px; }
+    }
+
+    body {
+      background: #0f1724;
+      color: #e6eef8;
+      font-family: "Segoe UI", sans-serif;
+    }
+    .section-card {
+      background: #0f1b2a;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 8px 25px rgba(2,6,23,0.6);
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .form-control, .form-select {
+      background: #1a2535;
+      border: none;
+      color: #fff;
+    }
+    .form-control:focus {
+      background: #1a2535;
+      border: 1px solid #0dcaf0;
+      box-shadow: 0 0 8px rgba(13,202,240,0.5);
+    }
+    .btn-cta {
+      background: linear-gradient(90deg,#0dcaf0,#9b59b6);
+      color: #fff;
+      border: none;
+    }
+    .btn-cta:hover {
+      opacity: 0.9;
+    }
+    .contact-icon {
+      font-size: 1.4rem;
+      color: #0dcaf0;
+    }
+    .social-links a {
+      font-size: 1.5rem;
+      margin-right: 15px;
+      color: #e6eef8;
+      transition: color 0.3s ease;
+    }
+    .social-links a:hover {
+      color: #0dcaf0;
+    }
